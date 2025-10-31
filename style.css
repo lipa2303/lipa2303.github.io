@@ -1,0 +1,36 @@
+h1 {
+	color: pink;
+	font-family: Geneva;
+	font-size: 50px;
+}
+.name {
+	margin-left: 180px;
+}
+ body {background-color: gray;
+}
+button {
+	font-size: 30px;
+	color: violet;
+}
+.contacts {
+	font-size: 15px;
+}
+.slave {
+margin-left: 110px;
+}
+.card {
+margin-left: 400px;
+}
+.cat {
+	margin-left: 90px;
+}
+.food {
+	margin-left: -350px;
+}
+.description {
+font-size: 20px;
+font-family: Geneva;
+}
+.title {
+	font-size: 20px;
+}
